@@ -127,6 +127,55 @@ li {
   color: var(--text);
 }
 
+.download-box {
+  margin: 1.5rem 0;
+  padding: 1.15rem 1.25rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem 1.25rem;
+}
+
+.download-meta {
+  margin: 0;
+  font-size: 0.925rem;
+  color: var(--muted);
+}
+
+.download-meta strong {
+  display: block;
+  color: var(--text);
+  font-size: 1rem;
+  margin-bottom: 0.1rem;
+}
+
+.download-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1.25rem;
+  background: var(--primary);
+  color: #10161A;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border-radius: 0.65rem;
+  border: none;
+}
+
+.download-btn:hover {
+  opacity: 0.92;
+}
+
+.download-btn:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
 nav {
   display: flex;
   flex-wrap: wrap;
